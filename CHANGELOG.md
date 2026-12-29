@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `.github/workflows/contact-data.yml`: CI fails when a new commit holds an email address or
+  phone number, in its author, message or added lines
 - `docs/deployment.md` — end-to-end bootstrap guide
 - `docs/stubs/` — 4 seed file templates (heartbeat.yaml, goals.json, system-orchestrator.md, AGENTS.md)
 
